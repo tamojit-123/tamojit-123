@@ -9,9 +9,9 @@
 ## 👨‍💻 About Me
 
 - 🏢 Developer at **Allstate India**  
-- 🔭 Currently building: **Web Splash**  
-- 🌱 Learning: **Backend with Spring Boot & AI**  
-- 👯 Open to collaborating on: **React, Node, Java projects**  
+- 🔭 Currently building: **AI Agentic Solutions**  
+- 🌱 Learning: **AI**  
+- 👯 Open to collaborating on: **React, Node, Java projects and AI projects**  
 - 🤝 Looking for help with: **MERN & MEAN stacks**  
 - 💬 Ask me about: **Full Stack Development, APIs, AI**  
 - 📫 Reach me at: **tamo.das.97@gmail.com**  
