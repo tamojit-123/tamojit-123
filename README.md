@@ -1,81 +1,46 @@
-<h1 align="center">Hi there, I'm Tamojit! 👋</h1>
-
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/40804626/155834092-965f327f-4861-4570-8b96-d41ed2d1cba4.png" alt="Banner" />
-</p>
-
----
-
-## 👨‍💻 About Me
-
-- 🏢 Developer at **Allstate India**  
-- 🔭 Currently building: **AI Agentic Solutions**  
-- 🌱 Learning: **AI**  
-- 👯 Open to collaborating on: **React, Node, Java projects and AI projects**  
-- 🤝 Looking for help with: **MERN & MEAN stacks**  
-- 💬 Ask me about: **Full Stack Development, APIs, AI**  
-- 📫 Reach me at: **tamo.das.97@gmail.com**  
-
-🔗 **Connect with me:**  
-[LinkedIn](https://www.linkedin.com/in/tamojit-das-365b19118/) | [Google Developer Profile](https://developers.google.com/profile/u/116908081087483481302)
-
-⚡ **Fun fact:**  
-*Banging your head against a wall for one hour burns 150 calories 😄*
-
----
-
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=tamojit-123" alt="GitHub Trophy"/>
-  </a>
-</p>
-
----
-
-## 🚀 Favorite Project
-
-- 🤖 **PR Review Bot**  
-  *Automating pull request reviews and making collaboration smarter.*
-
----
-
-## 💻 Languages & Tools
-
-<p align="center">
-  <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="springboot" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="postman" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-</p>
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=tamojit-123&show_icons=true&locale=en&layout=compact" alt="Top Languages"/>
+  <img src="./assets/hero.svg" width="100%" alt="Tamojit Das, Software Engineer in Bengaluru, full-stack and agentic AI. Full-stack engineer building agentic AI systems and developer tools." />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tamojit-123&show_icons=true&locale=en" alt="GitHub Stats"/>
+  <a href="https://tamojit.vercel.app/world"><img src="https://img.shields.io/badge/Drive%20through%20my%20world-0b0f1f?style=for-the-badge&logo=compass&logoColor=e8632c&labelColor=0b0f1f&color=e8632c" alt="Drive through my world" /></a>
+  <a href="https://tamojit.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0b0f1f?style=for-the-badge&logo=vercel&logoColor=4dffc3&labelColor=0b0f1f&color=1f2747" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/tamojit-das-365b19118/"><img src="https://img.shields.io/badge/LinkedIn-0b0f1f?style=for-the-badge&logo=linkedin&logoColor=9d6bff&labelColor=0b0f1f&color=1f2747" alt="LinkedIn" /></a>
+  <a href="https://developers.google.com/profile/u/116908081087483481302"><img src="https://img.shields.io/badge/Google%20Dev-0b0f1f?style=for-the-badge&logo=google&logoColor=ffd9a0&labelColor=0b0f1f&color=1f2747" alt="Google Developer Profile" /></a>
+  <a href="mailto:tamo.das.97@gmail.com"><img src="https://img.shields.io/badge/Email-0b0f1f?style=for-the-badge&logo=gmail&logoColor=ff5c6c&labelColor=0b0f1f&color=1f2747" alt="Email" /></a>
 </p>
 
----
-
-## 🔥 Current Streak
-
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tamojit-123&" alt="GitHub Streak"/>
+  <a href="https://github.com/tamojit-123/opensource-repo-analyser"><img src="./assets/repo-analyser.svg" width="100%" alt="Open Source Repo Analyser: Multi-agent GitHub repository analysis system built with Google ADK, FastAPI, and async Python services." /></a>
 </p>
 
----
+<p align="center">
+  <a href="https://github.com/tamojit-123/project-context-map-mcp"><img src="./assets/context-map.svg" width="49%" alt="Project Context Map MCP: a map of your repository for AI coding agents" /></a>
+  <a href="https://github.com/tamojit-123/pr-reviewer-bot"><img src="./assets/pr-bot.svg" width="49%" alt="PR Review Bot: reviews pull request diffs with Gemini" /></a>
+</p>
 
 <p align="center">
-  Made with ❤️ by <strong>Tamojit</strong>
+  <img src="./assets/journey.svg" width="100%" alt="2019 first internship, 2021 StackRoute trainee, 2022 Java at Allstate, 2023 React platforms, 2026 agentic AI systems" />
+</p>
+
+<p align="center">
+  <img src="./assets/toolbox.svg" width="100%" alt="Google ADK, Python, FastAPI, MCP, Gemini, CX Agent Studio, Azure AI Foundry, GCP, Docker, React, TypeScript, Java, Spring Boot, Node.js, Angular, Redux, SQL, MongoDB, GitHub Actions" />
+</p>
+
+<details>
+  <summary align="center"><sub><b>📊 GitHub Stats &amp; Activity</b></sub></summary>
+  <br />
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api?username=tamojit-123&show_icons=true&locale=en&bg_color=0b0f1f&border_color=2a3155&title_color=4dffc3&icon_color=ffd9a0&text_color=c7cbe0" alt="GitHub Stats" height="165" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=tamojit-123&layout=compact&locale=en&bg_color=0b0f1f&border_color=2a3155&title_color=9d6bff&text_color=c7cbe0" alt="Top Languages" height="165" />
+  </p>
+  <p align="center">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=tamojit-123&background=0b0f1f&border=2a3155&stroke=2a3155&ring=4dffc3&fire=e8632c&currStreakNum=ffd9a0&sideNums=f3f5ff&currStreakLabel=4dffc3&sideLabels=c7cbe0&dates=7c85ab" alt="GitHub Streak" />
+  </p>
+</details>
+
+<br />
+
+<p align="center">
+  <a href="https://tamojit.vercel.app/world"><b>You've read about it. Now take the rover for a drive →</b></a>
 </p>

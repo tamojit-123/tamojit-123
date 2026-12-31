@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Helvetica,Arial,sans-serif">
+  <style>
+    .run{animation:r 6s linear infinite}
+    @keyframes r{to{stroke-dashoffset:-1856}}
+    .f{stroke-dasharray:8 8;animation:f 1.1s linear infinite}
+    @keyframes f{to{stroke-dashoffset:-32}}
+    .n{animation:n 2.2s ease-in-out infinite}
+    @keyframes n{0%,100%{opacity:1}50%{opacity:.4}}
+    .hr{transform-box:fill-box;transform-origin:center;animation:hr 2.6s ease-out infinite}
+    @keyframes hr{0%{transform:scale(1);opacity:.55}100%{transform:scale(2.1);opacity:0}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}.hr{opacity:0}}
+  </style>
+  <defs>
+    <radialGradient id="amberGlow" cx="44%" cy="32%" r="48%">
+      <stop offset="0" stop-color="#ffb86b" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#ffb86b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#2a3155" opacity=".45"/>
+    </pattern>
+    <clipPath id="cp"><rect width="600" height="340" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cp)">
+    <rect width="600" height="340" fill="#0b0f1f"/>
+    <rect width="600" height="190" fill="url(#dotGrid)"/>
+    <rect width="600" height="340" fill="url(#amberGlow)"/>
+
+    <!-- Badge -->
+    <rect x="28" y="22" width="112" height="26" rx="13" fill="#241c1a" stroke="#ffb86b" stroke-opacity=".45"/>
+    <text x="84" y="39" text-anchor="middle" font-size="11" font-weight="700" fill="#ffb86b" letter-spacing=".8">FEATURED</text>
+
+    <!-- Animated repository graph -->
+    <g stroke="#ffb86b" stroke-width="2" opacity=".62">
+      <path class="f" d="M135 72L265 130"/>
+      <path class="f" d="M265 130L348 56"/>
+      <path class="f" d="M348 56L458 118"/>
+      <path class="f" d="M458 118L516 48"/>
+      <path class="f" d="M135 72L192 152"/>
+      <path class="f" d="M192 152L265 130"/>
+      <path class="f" d="M265 130L404 158"/>
+      <path class="f" d="M404 158L458 118"/>
+    </g>
+
+    <!-- Hub node pulse -->
+    <circle class="hr" cx="265" cy="130" r="14" fill="none" stroke="#ffb86b" stroke-width="2"/>
+
+    <!-- Graph nodes -->
+    <g fill="#ffb86b">
+      <circle class="n" style="animation-delay:0s" cx="135" cy="72" r="8"/>
+      <circle cx="265" cy="130" r="13"/>
+      <circle cx="265" cy="130" r="5" fill="#0b0f1f"/>
+      <circle class="n" style="animation-delay:-0.5s" cx="348" cy="56" r="8"/>
+      <circle class="n" style="animation-delay:-0.9s" cx="458" cy="118" r="9"/>
+      <circle class="n" style="animation-delay:-1.3s" cx="516" cy="48" r="7"/>
+      <circle class="n" style="animation-delay:-1.6s" cx="192" cy="152" r="8"/>
+      <circle class="n" style="animation-delay:-1.9s" cx="404" cy="158" r="8"/>
+    </g>
+
+    <!-- Divider -->
+    <line x1="30" y1="184" x2="570" y2="184" stroke="#222a4a" stroke-width="1"/>
+
+    <!-- Card copy -->
+    <text x="32" y="226" font-size="33" font-weight="800" fill="#fff">Project Context Map</text>
+    <text x="32" y="261" font-size="20" fill="#c7cbe0">Gives AI coding agents a live map</text>
+    <text x="32" y="288" font-size="20" fill="#c7cbe0">of your entire repository.</text>
+    <text x="32" y="318" font-size="15" font-weight="600" fill="#ffb86b" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace">MCP server · CLI · npm</text>
+    <text x="568" y="318" text-anchor="end" font-size="15" font-weight="700" fill="#ffd9a0">Explore →</text>
+  </g>
+
+  <rect x="2" y="2" width="596" height="336" rx="16" fill="none" stroke="#2a3155" stroke-width="2"/>
+  <rect class="run" x="2" y="2" width="596" height="336" rx="16" fill="none" stroke="#ffb86b" stroke-width="3" stroke-dasharray="180 1676"/>
+</svg>
