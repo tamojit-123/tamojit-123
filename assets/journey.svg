@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Helvetica,Arial,sans-serif">
+  <style>
+    .f{stroke-dasharray:14 14;animation:f 1.1s linear infinite}
+    @keyframes f{to{stroke-dashoffset:-28}}
+    .now{transform-origin:1100px 90px;animation:nw 2.2s ease-out infinite}
+    @keyframes nw{0%{transform:scale(1);opacity:.75}100%{transform:scale(2.3);opacity:0}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}.now{opacity:0}}
+  </style>
+  <defs>
+    <radialGradient id="roadGlow" cx="92%" cy="30%" r="30%">
+      <stop offset="0" stop-color="#4dffc3" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#4dffc3" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="dotGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="jClip"><rect width="1200" height="310" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#jClip)">
+    <rect width="1200" height="310" fill="#0b0f1f"/>
+    <rect width="1200" height="310" fill="url(#roadGlow)"/>
+
+    <!-- Title -->
+    <text x="42" y="48" font-size="26" font-weight="800" fill="#fff">The road so far</text>
+    <text x="42" y="72" font-size="13" fill="#7c85ab" font-weight="600" letter-spacing="1">2019 → 2026</text>
+
+    <!-- Winding road -->
+    <path d="M40 210C200 210 200 100 360 100S520 210 680 210S840 90 1000 90L1160 90" fill="none" stroke="#222846" stroke-width="32" stroke-linecap="round"/>
+    <path d="M40 210C200 210 200 100 360 100S520 210 680 210S840 90 1000 90L1160 90" fill="none" stroke="#313961" stroke-width="24" stroke-linecap="round"/>
+    <path class="f" d="M40 210C200 210 200 100 360 100S520 210 680 210S840 90 1000 90L1160 90" fill="none" stroke="#e9c98a" stroke-width="3"/>
+
+    <!-- Traveling rover beacon -->
+    <g filter="url(#dotGlow)">
+      <circle r="11" fill="#ff7a3d">
+        <animateMotion dur="10s" repeatCount="indefinite" path="M40 210C200 210 200 100 360 100S520 210 680 210S840 90 1000 90L1160 90"/>
+      </circle>
+    </g>
+
+    <!-- Milestones -->
+    <circle cx="90" cy="208" r="9" fill="#0b0f1f" stroke="#ffd9a0" stroke-width="3.5"/>
+    <text x="90" y="256" text-anchor="middle" font-size="24" font-weight="800" fill="#ffd9a0">2019</text>
+    <text x="90" y="282" text-anchor="middle" font-size="16" fill="#c7cbe0">First internship</text>
+
+    <circle cx="360" cy="100" r="9" fill="#0b0f1f" stroke="#ffd9a0" stroke-width="3.5"/>
+    <text x="360" y="46" text-anchor="middle" font-size="24" font-weight="800" fill="#ffd9a0">2021</text>
+    <text x="360" y="72" text-anchor="middle" font-size="16" fill="#c7cbe0">StackRoute trainee</text>
+
+    <circle cx="680" cy="210" r="9" fill="#0b0f1f" stroke="#ffd9a0" stroke-width="3.5"/>
+    <text x="680" y="258" text-anchor="middle" font-size="24" font-weight="800" fill="#ffd9a0">2022</text>
+    <text x="680" y="284" text-anchor="middle" font-size="16" fill="#c7cbe0">Java at Allstate</text>
+
+    <circle cx="912" cy="96" r="9" fill="#0b0f1f" stroke="#9d6bff" stroke-width="3.5"/>
+    <text x="912" y="168" text-anchor="middle" font-size="24" font-weight="800" fill="#d0b8ff">2023</text>
+    <text x="912" y="194" text-anchor="middle" font-size="16" fill="#c7cbe0">React platforms</text>
+
+    <circle class="now" cx="1100" cy="90" r="11" fill="none" stroke="#4dffc3" stroke-width="2.5"/>
+    <circle cx="1100" cy="90" r="10" fill="#4dffc3" stroke="#0b0f1f" stroke-width="3"/>
+    <text x="1100" y="156" text-anchor="middle" font-size="24" font-weight="800" fill="#4dffc3">2026</text>
+    <text x="1100" y="182" text-anchor="middle" font-size="16" fill="#f3f5ff" font-weight="600">Voice AI agents</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="308" rx="17" fill="none" stroke="#2a3155" stroke-width="2"/>
+</svg>

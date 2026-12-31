@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="172" viewBox="0 0 1200 172" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Helvetica,Arial,sans-serif">
+  <style>
+    .a{animation:a 30s linear infinite}
+    .b{animation:b 34s linear infinite}
+    @keyframes a{from{transform:translateX(0)}to{transform:translateX(-1476px)}}
+    @keyframes b{from{transform:translateX(-1549px)}to{transform:translateX(0)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <clipPath id="tClip"><rect width="1200" height="172" rx="18"/></clipPath>
+    <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b0f1f"/>
+      <stop offset="1" stop-color="#0b0f1f" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b0f1f" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0b0f1f"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#tClip)">
+    <rect width="1200" height="172" fill="#0b0f1f"/>
+
+    <!-- Row 1: AI / Cloud / Backend -->
+    <g class="a">
+      <g transform="translate(0 4)">
+        <rect x="0" y="24" width="174" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="87" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">Google ADK</text>
+        <rect x="190" y="24" width="122" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="251" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">Python</text>
+        <rect x="328" y="24" width="135" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="395.5" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">FastAPI</text>
+        <rect x="479" y="24" width="83" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="520.5" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">MCP</text>
+        <rect x="578" y="24" width="122" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="639" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">Gemini</text>
+        <rect x="716" y="24" width="239" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="835.5" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">CX Agent Studio</text>
+        <rect x="971" y="24" width="252" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="1097" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">Azure AI Foundry</text>
+        <rect x="1239" y="24" width="83" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="1280.5" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">GCP</text>
+        <rect x="1338" y="24" width="122" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="1399" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">Docker</text>
+      </g>
+      <g transform="translate(1476 4)">
+        <rect x="0" y="24" width="174" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="87" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">Google ADK</text>
+        <rect x="190" y="24" width="122" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="251" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">Python</text>
+        <rect x="328" y="24" width="135" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="395.5" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">FastAPI</text>
+        <rect x="479" y="24" width="83" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="520.5" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">MCP</text>
+        <rect x="578" y="24" width="122" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="639" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">Gemini</text>
+        <rect x="716" y="24" width="239" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="835.5" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">CX Agent Studio</text>
+        <rect x="971" y="24" width="252" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="1097" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">Azure AI Foundry</text>
+        <rect x="1239" y="24" width="83" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="1280.5" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">GCP</text>
+        <rect x="1338" y="24" width="122" height="48" rx="24" fill="#10212a" stroke="#4dffc3" stroke-width="1.4"/><text x="1399" y="55" text-anchor="middle" font-size="20" font-weight="600" fill="#eafff8">Docker</text>
+      </g>
+    </g>
+
+    <!-- Row 2: Full-Stack / DevOps -->
+    <g class="b">
+      <g transform="translate(0 4)">
+        <rect x="0" y="92" width="109" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="54.5" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">React</text>
+        <rect x="125" y="92" width="174" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="212" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">TypeScript</text>
+        <rect x="315" y="92" width="96" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="363" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">Java</text>
+        <rect x="427" y="92" width="187" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="520.5" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">Spring Boot</text>
+        <rect x="630" y="92" width="135" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="697.5" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">Node.js</text>
+        <rect x="781" y="92" width="135" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="848.5" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">Angular</text>
+        <rect x="932" y="92" width="109" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="986.5" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">Redux</text>
+        <rect x="1057" y="92" width="83" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="1098.5" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">SQL</text>
+        <rect x="1156" y="92" width="135" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="1223.5" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">MongoDB</text>
+        <rect x="1307" y="92" width="226" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="1420" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">GitHub Actions</text>
+      </g>
+      <g transform="translate(1549 4)">
+        <rect x="0" y="92" width="109" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="54.5" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">React</text>
+        <rect x="125" y="92" width="174" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="212" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">TypeScript</text>
+        <rect x="315" y="92" width="96" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="363" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">Java</text>
+        <rect x="427" y="92" width="187" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="520.5" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">Spring Boot</text>
+        <rect x="630" y="92" width="135" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="697.5" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">Node.js</text>
+        <rect x="781" y="92" width="135" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="848.5" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">Angular</text>
+        <rect x="932" y="92" width="109" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="986.5" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">Redux</text>
+        <rect x="1057" y="92" width="83" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="1098.5" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">SQL</text>
+        <rect x="1156" y="92" width="135" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="1223.5" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">MongoDB</text>
+        <rect x="1307" y="92" width="226" height="48" rx="24" fill="#191632" stroke="#9d6bff" stroke-width="1.4"/><text x="1420" y="123" text-anchor="middle" font-size="20" font-weight="600" fill="#f3eeff">GitHub Actions</text>
+      </g>
+    </g>
+
+    <!-- Edge fade masks for seamless marquee -->
+    <rect x="0" y="0" width="88" height="172" fill="url(#fadeL)"/>
+    <rect x="1112" y="0" width="88" height="172" fill="url(#fadeR)"/>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="170" rx="17" fill="none" stroke="#2a3155" stroke-width="2"/>
+</svg>
