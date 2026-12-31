@@ -51,7 +51,7 @@
     <text x="680" y="258" text-anchor="middle" font-size="24" font-weight="800" fill="#ffd9a0">2022</text>
     <text x="680" y="284" text-anchor="middle" font-size="16" fill="#c7cbe0">Java at Allstate</text>
 
-    <circle cx="912" cy="96" r="9" fill="#0b0f1f" stroke="#9d6bff" stroke-width="3.5"/>
+    <circle cx="912" cy="108" r="9" fill="#0b0f1f" stroke="#9d6bff" stroke-width="3.5"/>
     <text x="912" y="168" text-anchor="middle" font-size="24" font-weight="800" fill="#d0b8ff">2023</text>
     <text x="912" y="194" text-anchor="middle" font-size="16" fill="#c7cbe0">React platforms</text>
 
