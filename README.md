@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Tamojit Das, Software Engineer in Bengaluru, full-stack and agentic AI. Some people call on the worst day of their week. I build the voice agents that answer." />
+  <img src="./assets/hero.svg" width="100%" alt="Tamojit Das, Software Engineer in Bengaluru, full-stack and agentic AI. Full-stack engineer building agentic AI systems and developer tools." />
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/call.svg" width="100%" alt="Illustrative call. Caller: I just had an accident. Agent: I'm here, are you somewhere safe? At Allstate India I build an agentic voice agent for claim intake with Python, FastAPI, Google ADK and GCP." />
+  <a href="https://github.com/tamojit-123/opensource-repo-analyser"><img src="./assets/repo-analyser.svg" width="100%" alt="Open Source Repo Analyser: Multi-agent GitHub repository analysis system built with Google ADK, FastAPI, and async Python services." /></a>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/journey.svg" width="100%" alt="2019 first internship, 2021 StackRoute trainee, 2022 Java at Allstate, 2023 React platforms, 2026 voice AI agents" />
+  <img src="./assets/journey.svg" width="100%" alt="2019 first internship, 2021 StackRoute trainee, 2022 Java at Allstate, 2023 React platforms, 2026 agentic AI systems" />
 </p>
 
 <p align="center">

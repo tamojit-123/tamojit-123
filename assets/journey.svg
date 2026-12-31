@@ -58,7 +58,7 @@
     <circle class="now" cx="1100" cy="90" r="11" fill="none" stroke="#4dffc3" stroke-width="2.5"/>
     <circle cx="1100" cy="90" r="10" fill="#4dffc3" stroke="#0b0f1f" stroke-width="3"/>
     <text x="1100" y="156" text-anchor="middle" font-size="24" font-weight="800" fill="#4dffc3">2026</text>
-    <text x="1100" y="182" text-anchor="middle" font-size="16" fill="#f3f5ff" font-weight="600">Voice AI agents</text>
+    <text x="1100" y="182" text-anchor="middle" font-size="16" fill="#f3f5ff" font-weight="600">Agentic AI systems</text>
   </g>
 
   <rect x="1" y="1" width="1198" height="308" rx="17" fill="none" stroke="#2a3155" stroke-width="2"/>
